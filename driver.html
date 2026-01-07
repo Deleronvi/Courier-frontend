@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Courier Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<div class="flex min-h-screen">
+
+  <!-- SIDEBAR -->
+  <aside class="w-64 bg-green-700 text-white p-6">
+<h2 class="text-xl font-bold mb-6">
+  Courier Dashboard<br>
+  <span class="text-sm font-normal" id="userEmail"></span>
+</h2>
+
+    <ul class="space-y-4">
+      <li class="font-semibold">My Active Jobs (0)</li>
+      <li>
+        <button onclick="logout()" class="text-red-300">
+          Logout
+        </button>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+ <main class="flex-1 p-8">
+  <h1 id="availableTitle" class="text-2xl font-bold mb-6"></h1>
+
+  <div id="availableJobs"></div>
+
+  <h2 class="text-xl font-semibold mt-10 mb-4">My Active Jobs</h2>
+  <div id="activeJobs"></div>
+</main>
+
+</div>
+
+<script src="driver.js"></script>
+
+</body>
+</html>
